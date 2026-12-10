@@ -1,0 +1,2 @@
+IL MIO TEMPO – versione 0.3
+Aprire index.html per una prova locale. Per installazione e offline pubblicare tutti i file su hosting HTTPS. Genera-link.html genera link regalo con nome, dedica e tema. Non inserire informazioni riservate nei link. I dati restano nel browser; effettuare backup. La versione mantiene la chiave di salvataggio precedente.
