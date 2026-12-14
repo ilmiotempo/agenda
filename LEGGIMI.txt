@@ -1,2 +1,4 @@
-IL MIO TEMPO 0.4
-Aggiornamento: caricare gli otto file nella stessa directory del repository agenda, senza cancellare i dati del browser o disinstallare la app. Conservare il backup 0.3. La chiave localStorage ilmiotempo-v1 resta invariata. Dopo pubblicazione chiudere e riaprire online; il service worker si aggiorna quando le vecchie finestre sono chiuse. Verificare versione 0.4 e dati precedenti, poi offline e backup. Non caricare backup o dati personali su GitHub.
+Il mio tempo v0.5 — 14 dicembre 2026
+Caricare gli 8 file nella radice del repository esistente. Non cancellare i dati locali né disinstallare. Conservare un backup prima di aggiornare.
+Novità: Home compatta, calendario in alto, foto profilo locale inclusa nel backup, grafico bilancio, ripristino anche dalla schermata iniziale.
+La foto viene ritagliata al centro automaticamente. Verificare su iPhone e Android.
