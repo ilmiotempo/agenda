@@ -1,4 +1,4 @@
-Il mio tempo v0.6 - 14 dicembre 2026
+Il mio tempo v1.0 - 15 dicembre 2026
 Caricare gli 8 file nella radice del repository esistente. Conservare il backup e non cancellare i dati o disinstallare.
 Novità: Carica/Cambia foto, date italiane, attività in ritardo, indicatori dei contatori, messaggi backup, codice regalo per recuperare nome, dedica e tema al primo accesso.
 Su iPhone copiare il codice regalo prima di installare; se il link non viene mantenuto incollarlo nella schermata iniziale dell’app. Collaudare su iPhone e Android.
